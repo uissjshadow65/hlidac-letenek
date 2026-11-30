@@ -16,7 +16,7 @@
     "KRK 2027-05-13": {
       "origin": "KRK",
       "return_date": "2027-05-13",
-      "price_per_person": 4255,
+      "price_per_person": 4254,
       "airlines": [
         "Ryanair"
       ],
@@ -63,7 +63,7 @@
     "VIE 2027-05-12": {
       "origin": "VIE",
       "return_date": "2027-05-12",
-      "price_per_person": 3388,
+      "price_per_person": 3389,
       "airlines": [
         "Austrian"
       ],
@@ -72,7 +72,7 @@
     "VIE 2027-05-13": {
       "origin": "VIE",
       "return_date": "2027-05-13",
-      "price_per_person": 3388,
+      "price_per_person": 3389,
       "airlines": [
         "Austrian"
       ],
@@ -3871,6 +3871,15 @@
         "KTW": 5305,
         "PRG": 4651,
         "VIE": 3388
+      }
+    },
+    {
+      "time": "2026-11-30T01:19+01:00",
+      "prices": {
+        "KRK": 3892,
+        "KTW": 5305,
+        "PRG": 4651,
+        "VIE": 3389
       }
     }
   ]
