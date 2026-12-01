@@ -34,7 +34,7 @@
     "KTW 2027-05-13": {
       "origin": "KTW",
       "return_date": "2027-05-13",
-      "price_per_person": 5263,
+      "price_per_person": 5261,
       "airlines": [
         "LOT"
       ],
@@ -4067,6 +4067,15 @@
       "prices": {
         "KRK": 3579,
         "KTW": 5263,
+        "PRG": 4651,
+        "VIE": 3381
+      }
+    },
+    {
+      "time": "2026-12-01T07:19+01:00",
+      "prices": {
+        "KRK": 3579,
+        "KTW": 5261,
         "PRG": 4651,
         "VIE": 3381
       }
