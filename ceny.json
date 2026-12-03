@@ -25,7 +25,7 @@
     "KTW 2027-05-12": {
       "origin": "KTW",
       "return_date": "2027-05-12",
-      "price_per_person": 6888,
+      "price_per_person": 6882,
       "airlines": [
         "LOT"
       ],
@@ -63,7 +63,7 @@
     "VIE 2027-05-12": {
       "origin": "VIE",
       "return_date": "2027-05-12",
-      "price_per_person": 3377,
+      "price_per_person": 3376,
       "airlines": [
         "Austrian"
       ],
@@ -72,7 +72,7 @@
     "VIE 2027-05-13": {
       "origin": "VIE",
       "return_date": "2027-05-13",
-      "price_per_person": 3377,
+      "price_per_person": 3376,
       "airlines": [
         "Austrian"
       ],
@@ -4546,6 +4546,15 @@
         "KTW": 5340,
         "PRG": 4955,
         "VIE": 3377
+      }
+    },
+    {
+      "time": "2026-12-03T19:19+01:00",
+      "prices": {
+        "KRK": 3983,
+        "KTW": 5340,
+        "PRG": 4955,
+        "VIE": 3376
       }
     }
   ]
