@@ -16,7 +16,7 @@
     "KRK 2027-05-13": {
       "origin": "KRK",
       "return_date": "2027-05-13",
-      "price_per_person": 4843,
+      "price_per_person": 4841,
       "airlines": [
         "SWISS"
       ],
@@ -4514,6 +4514,15 @@
     },
     {
       "time": "2026-12-03T15:19+01:00",
+      "prices": {
+        "KRK": 3746,
+        "KTW": 5344,
+        "PRG": 4955,
+        "VIE": 3377
+      }
+    },
+    {
+      "time": "2026-12-03T16:19+01:00",
       "prices": {
         "KRK": 3746,
         "KTW": 5344,
