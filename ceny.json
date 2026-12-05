@@ -63,7 +63,7 @@
     "VIE 2027-05-12": {
       "origin": "VIE",
       "return_date": "2027-05-12",
-      "price_per_person": 3387,
+      "price_per_person": 3386,
       "airlines": [
         "Austrian"
       ],
@@ -4856,6 +4856,15 @@
     },
     {
       "time": "2026-12-05T15:19+01:00",
+      "prices": {
+        "KRK": 3962,
+        "KTW": 5364,
+        "PRG": 4981,
+        "VIE": 3386
+      }
+    },
+    {
+      "time": "2026-12-05T16:19+01:00",
       "prices": {
         "KRK": 3962,
         "KTW": 5364,
