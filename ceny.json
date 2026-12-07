@@ -45,7 +45,7 @@
     "PRG 2027-05-12": {
       "origin": "PRG",
       "return_date": "2027-05-12",
-      "price_per_person": 4973,
+      "price_per_person": 4974,
       "airlines": [
         "Vueling"
       ],
@@ -63,7 +63,7 @@
     "VIE 2027-05-12": {
       "origin": "VIE",
       "return_date": "2027-05-12",
-      "price_per_person": 3384,
+      "price_per_person": 3387,
       "airlines": [
         "Austrian"
       ],
@@ -5099,6 +5099,15 @@
     },
     {
       "time": "2026-12-07T01:19+01:00",
+      "prices": {
+        "KRK": 3953,
+        "KTW": 5065,
+        "PRG": 4973,
+        "VIE": 3383
+      }
+    },
+    {
+      "time": "2026-12-07T02:19+01:00",
       "prices": {
         "KRK": 3953,
         "KTW": 5065,
