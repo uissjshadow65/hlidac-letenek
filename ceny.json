@@ -54,7 +54,7 @@
     "PRG 2027-05-13": {
       "origin": "PRG",
       "return_date": "2027-05-13",
-      "price_per_person": 4971,
+      "price_per_person": 4973,
       "airlines": [
         "Vueling"
       ],
@@ -5094,6 +5094,15 @@
         "KRK": 3953,
         "KTW": 5065,
         "PRG": 4971,
+        "VIE": 3383
+      }
+    },
+    {
+      "time": "2026-12-07T01:19+01:00",
+      "prices": {
+        "KRK": 3953,
+        "KTW": 5065,
+        "PRG": 4973,
         "VIE": 3383
       }
     }
