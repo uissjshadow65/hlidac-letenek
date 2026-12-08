@@ -25,7 +25,7 @@
     "KTW 2027-05-12": {
       "origin": "KTW",
       "return_date": "2027-05-12",
-      "price_per_person": 6929,
+      "price_per_person": 6930,
       "airlines": [
         "LOT"
       ],
@@ -82,7 +82,7 @@
   "failing_since": null,
   "last_daily_report": "2026-12-07",
   "alert_price": null,
-  "last_chart": "2026-12-07T22:19+01:00",
+  "last_chart": "2026-12-08T04:19+01:00",
   "history": [
     {
       "time": "2026-11-09T15:29+01:00",
@@ -5261,6 +5261,15 @@
     },
     {
       "time": "2026-12-08T03:19+01:00",
+      "prices": {
+        "KRK": 3986,
+        "KTW": 5128,
+        "PRG": 4671,
+        "VIE": 3389
+      }
+    },
+    {
+      "time": "2026-12-08T04:19+01:00",
       "prices": {
         "KRK": 3986,
         "KTW": 5128,
