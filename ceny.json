@@ -7,7 +7,7 @@
     "KRK 2027-05-12": {
       "origin": "KRK",
       "return_date": "2027-05-12",
-      "price_per_person": 3747,
+      "price_per_person": 3744,
       "airlines": [
         "Ryanair"
       ],
@@ -84,15 +84,6 @@
   "alert_price": null,
   "last_chart": "2026-12-10T06:21+01:00",
   "history": [
-    {
-      "time": "2026-11-10T07:19+01:00",
-      "prices": {
-        "KRK": 2663,
-        "KTW": 6046,
-        "PRG": 4488,
-        "VIE": 3865
-      }
-    },
     {
       "time": "2026-11-10T08:19+01:00",
       "prices": {
@@ -5470,6 +5461,15 @@
       "time": "2026-12-10T06:21+01:00",
       "prices": {
         "KRK": 3747,
+        "KTW": 5117,
+        "PRG": 4671,
+        "VIE": 3393
+      }
+    },
+    {
+      "time": "2026-12-10T07:19+01:00",
+      "prices": {
+        "KRK": 3744,
         "KTW": 5117,
         "PRG": 4671,
         "VIE": 3393
