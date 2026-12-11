@@ -54,7 +54,7 @@
     "PRG 2027-05-13": {
       "origin": "PRG",
       "return_date": "2027-05-13",
-      "price_per_person": 5108,
+      "price_per_person": 5113,
       "airlines": [
         "SWISS"
       ],
@@ -84,15 +84,6 @@
   "alert_price": null,
   "last_chart": "2026-12-11T00:19+01:00",
   "history": [
-    {
-      "time": "2026-11-11T01:19+01:00",
-      "prices": {
-        "KRK": 2655,
-        "KTW": 6034,
-        "PRG": 3870,
-        "VIE": 3866
-      }
-    },
     {
       "time": "2026-11-11T02:19+01:00",
       "prices": {
@@ -5450,6 +5441,15 @@
     },
     {
       "time": "2026-12-11T00:19+01:00",
+      "prices": {
+        "KRK": 3446,
+        "KTW": 5088,
+        "PRG": 4682,
+        "VIE": 3399
+      }
+    },
+    {
+      "time": "2026-12-11T01:19+01:00",
       "prices": {
         "KRK": 3446,
         "KTW": 5088,
