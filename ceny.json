@@ -7,9 +7,9 @@
     "KRK 2027-05-12": {
       "origin": "KRK",
       "return_date": "2027-05-12",
-      "price_per_person": 4065,
+      "price_per_person": 4199,
       "airlines": [
-        "Ryanair"
+        "easyJet"
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDhqBRIDS1JLcgUSA1BBUhoaEgoyMDI3LTA1LTEyagUSA1BBUnIFEgNLUktCAgEBSAGYAQE=&hl=cs&curr=CZK"
     },
@@ -84,15 +84,6 @@
   "alert_price": null,
   "last_chart": "2026-12-12T00:19+01:00",
   "history": [
-    {
-      "time": "2026-11-12T01:19+01:00",
-      "prices": {
-        "KRK": 2650,
-        "KTW": 6021,
-        "PRG": 3870,
-        "VIE": 3730
-      }
-    },
     {
       "time": "2026-11-12T02:19+01:00",
       "prices": {
@@ -5470,6 +5461,15 @@
       "time": "2026-12-12T00:19+01:00",
       "prices": {
         "KRK": 4065,
+        "KTW": 5102,
+        "PRG": 4682,
+        "VIE": 3397
+      }
+    },
+    {
+      "time": "2026-12-12T01:19+01:00",
+      "prices": {
+        "KRK": 4199,
         "KTW": 5102,
         "PRG": 4682,
         "VIE": 3397
