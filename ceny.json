@@ -54,9 +54,9 @@
     "PRG 2027-05-13": {
       "origin": "PRG",
       "return_date": "2027-05-13",
-      "price_per_person": 5114,
+      "price_per_person": 5017,
       "airlines": [
-        "SWISS"
+        "KLM"
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDhqBRIDUFJHcgUSA1BBUhoaEgoyMDI3LTA1LTEzagUSA1BBUnIFEgNQUkdCAgEBSAGYAQE=&hl=cs&curr=CZK"
     },
@@ -79,29 +79,11 @@
       "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDhqBRIDVklFcgUSA1BBUhoaEgoyMDI3LTA1LTEzagUSA1BBUnIFEgNWSUVCAgEBSAGYAQE=&hl=cs&curr=CZK"
     }
   },
-  "failing_since": "2026-12-14T00:22+01:00",
+  "failing_since": null,
   "last_daily_report": "2026-12-13",
   "alert_price": null,
-  "last_chart": "2026-12-13T19:19+01:00",
+  "last_chart": "2026-12-14T01:19+01:00",
   "history": [
-    {
-      "time": "2026-11-14T00:19+01:00",
-      "prices": {
-        "KRK": 2662,
-        "KTW": 6041,
-        "PRG": 3877,
-        "VIE": 3874
-      }
-    },
-    {
-      "time": "2026-11-14T01:19+01:00",
-      "prices": {
-        "KRK": 2661,
-        "KTW": 6041,
-        "PRG": 3877,
-        "VIE": 3874
-      }
-    },
     {
       "time": "2026-11-14T02:19+01:00",
       "prices": {
@@ -5459,6 +5441,15 @@
     },
     {
       "time": "2026-12-13T23:19+01:00",
+      "prices": {
+        "KRK": 4199,
+        "KTW": 5319,
+        "PRG": 4687,
+        "VIE": 3399
+      }
+    },
+    {
+      "time": "2026-12-14T01:19+01:00",
       "prices": {
         "KRK": 4199,
         "KTW": 5319,
