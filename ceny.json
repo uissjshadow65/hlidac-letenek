@@ -63,7 +63,7 @@
     "VIE 2027-05-12": {
       "origin": "VIE",
       "return_date": "2027-05-12",
-      "price_per_person": 3400,
+      "price_per_person": 3398,
       "airlines": [
         "Austrian"
       ],
@@ -79,83 +79,11 @@
       "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDhqBRIDVklFcgUSA1BBUhoaEgoyMDI3LTA1LTEzagUSA1BBUnIFEgNWSUVCAgEBSAGYAQE=&hl=cs&curr=CZK"
     }
   },
-  "failing_since": "2026-12-18T08:22+01:00",
+  "failing_since": null,
   "last_daily_report": "2026-12-18",
   "alert_price": null,
-  "last_chart": "2026-12-18T07:23+01:00",
+  "last_chart": "2026-12-18T19:19+01:00",
   "history": [
-    {
-      "time": "2026-11-18T08:19+01:00",
-      "prices": {
-        "KRK": 2607,
-        "KTW": 6030,
-        "PRG": 3877,
-        "VIE": 3381
-      }
-    },
-    {
-      "time": "2026-11-18T11:19+01:00",
-      "prices": {
-        "KRK": 2607,
-        "KTW": 6030,
-        "PRG": 3877,
-        "VIE": 3381
-      }
-    },
-    {
-      "time": "2026-11-18T12:22+01:00",
-      "prices": {
-        "KRK": 2607,
-        "KTW": 6030,
-        "PRG": 3877,
-        "VIE": 3381
-      }
-    },
-    {
-      "time": "2026-11-18T13:19+01:00",
-      "prices": {
-        "KRK": 2607,
-        "KTW": 6030,
-        "PRG": 3877,
-        "VIE": 3387
-      }
-    },
-    {
-      "time": "2026-11-18T16:19+01:00",
-      "prices": {
-        "KRK": 2608,
-        "KTW": 6033,
-        "PRG": 3877,
-        "VIE": 3385
-      }
-    },
-    {
-      "time": "2026-11-18T17:19+01:00",
-      "prices": {
-        "KRK": 2608,
-        "KTW": 6028,
-        "PRG": 4194,
-        "VIE": 3384
-      }
-    },
-    {
-      "time": "2026-11-18T18:19+01:00",
-      "prices": {
-        "KRK": 2606,
-        "KTW": 6027,
-        "PRG": 4194,
-        "VIE": 3384
-      }
-    },
-    {
-      "time": "2026-11-18T19:19+01:00",
-      "prices": {
-        "KRK": 2606,
-        "KTW": 6027,
-        "PRG": 4194,
-        "VIE": 3386
-      }
-    },
     {
       "time": "2026-11-18T20:19+01:00",
       "prices": {
@@ -5140,6 +5068,15 @@
         "KTW": 4756,
         "PRG": 4689,
         "VIE": 3400
+      }
+    },
+    {
+      "time": "2026-12-18T19:19+01:00",
+      "prices": {
+        "KRK": 3474,
+        "KTW": 4756,
+        "PRG": 4689,
+        "VIE": 3398
       }
     }
   ]
