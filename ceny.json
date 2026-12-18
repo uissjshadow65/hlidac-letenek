@@ -45,9 +45,9 @@
     "PRG 2027-05-12": {
       "origin": "PRG",
       "return_date": "2027-05-12",
-      "price_per_person": 4689,
+      "price_per_person": 4629,
       "airlines": [
-        "KLM"
+        "Condor"
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDhqBRIDUFJHcgUSA1BBUhoaEgoyMDI3LTA1LTEyagUSA1BBUnIFEgNQUkdCAgEBSAGYAQE=&hl=cs&curr=CZK"
     },
@@ -5067,6 +5067,15 @@
         "KRK": 3474,
         "KTW": 4756,
         "PRG": 4689,
+        "VIE": 3399
+      }
+    },
+    {
+      "time": "2026-12-18T22:19+01:00",
+      "prices": {
+        "KRK": 3474,
+        "KTW": 4756,
+        "PRG": 4629,
         "VIE": 3399
       }
     }
