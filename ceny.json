@@ -45,7 +45,7 @@
     "PRG 2027-05-12": {
       "origin": "PRG",
       "return_date": "2027-05-12",
-      "price_per_person": 4629,
+      "price_per_person": 4631,
       "airlines": [
         "Condor"
       ],
@@ -79,47 +79,11 @@
       "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDhqBRIDVklFcgUSA1BBUhoaEgoyMDI3LTA1LTEzagUSA1BBUnIFEgNWSUVCAgEBSAGYAQE=&hl=cs&curr=CZK"
     }
   },
-  "failing_since": "2026-12-19T05:25+01:00",
-  "last_daily_report": "2026-12-18",
+  "failing_since": null,
+  "last_daily_report": "2026-12-19",
   "alert_price": null,
   "last_chart": "2026-12-19T04:19+01:00",
   "history": [
-    {
-      "time": "2026-11-19T05:19+01:00",
-      "prices": {
-        "KRK": 2679,
-        "KTW": 6028,
-        "PRG": 4194,
-        "VIE": 3387
-      }
-    },
-    {
-      "time": "2026-11-19T06:19+01:00",
-      "prices": {
-        "KRK": 2679,
-        "KTW": 6028,
-        "PRG": 4194,
-        "VIE": 3387
-      }
-    },
-    {
-      "time": "2026-11-19T07:21+01:00",
-      "prices": {
-        "KRK": 2679,
-        "KTW": 6028,
-        "PRG": 4194,
-        "VIE": 3387
-      }
-    },
-    {
-      "time": "2026-11-19T08:19+01:00",
-      "prices": {
-        "KRK": 2679,
-        "KTW": 6028,
-        "PRG": 4194,
-        "VIE": 3386
-      }
-    },
     {
       "time": "2026-11-19T09:19+01:00",
       "prices": {
@@ -5022,6 +4986,15 @@
         "KRK": 3474,
         "KTW": 4756,
         "PRG": 4629,
+        "VIE": 3399
+      }
+    },
+    {
+      "time": "2026-12-19T08:19+01:00",
+      "prices": {
+        "KRK": 3474,
+        "KTW": 4756,
+        "PRG": 4631,
         "VIE": 3399
       }
     }
