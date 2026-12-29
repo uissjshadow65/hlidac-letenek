@@ -16,7 +16,7 @@
     "KRK 2027-05-13": {
       "origin": "KRK",
       "return_date": "2027-05-13",
-      "price_per_person": 3390,
+      "price_per_person": 3279,
       "airlines": [
         "easyJet"
       ],
@@ -3803,6 +3803,15 @@
     },
     {
       "time": "2026-12-29T21:20+01:00",
+      "prices": {
+        "KRK": 3152,
+        "KTW": 5297,
+        "PRG": 4497,
+        "VIE": 3401
+      }
+    },
+    {
+      "time": "2026-12-29T22:21+01:00",
       "prices": {
         "KRK": 3152,
         "KTW": 5297,
