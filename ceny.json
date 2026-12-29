@@ -79,29 +79,11 @@
       "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDhqBRIDVklFcgUSA1BBUhoaEgoyMDI3LTA1LTEzagUSA1BBUnIFEgNWSUVCAgEBSAGYAQE=&hl=cs&curr=CZK"
     }
   },
-  "failing_since": "2026-12-29T01:23+01:00",
+  "failing_since": null,
   "last_daily_report": "2026-12-28",
   "alert_price": null,
   "last_chart": "2026-12-28T23:19+01:00",
   "history": [
-    {
-      "time": "2026-11-29T01:19+01:00",
-      "prices": {
-        "KRK": 4028,
-        "KTW": 5283,
-        "PRG": 4955,
-        "VIE": 3394
-      }
-    },
-    {
-      "time": "2026-11-29T02:19+01:00",
-      "prices": {
-        "KRK": 4028,
-        "KTW": 5283,
-        "PRG": 4955,
-        "VIE": 3394
-      }
-    },
     {
       "time": "2026-11-29T03:22+01:00",
       "prices": {
@@ -3866,6 +3848,15 @@
     },
     {
       "time": "2026-12-29T00:19+01:00",
+      "prices": {
+        "KRK": 3152,
+        "KTW": 5297,
+        "PRG": 4497,
+        "VIE": 3402
+      }
+    },
+    {
+      "time": "2026-12-29T03:19+01:00",
       "prices": {
         "KRK": 3152,
         "KTW": 5297,
