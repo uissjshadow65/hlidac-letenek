@@ -16,7 +16,7 @@
     "KRK 2027-05-13": {
       "origin": "KRK",
       "return_date": "2027-05-13",
-      "price_per_person": 3279,
+      "price_per_person": 3531,
       "airlines": [
         "easyJet"
       ],
@@ -25,7 +25,7 @@
     "KTW 2027-05-12": {
       "origin": "KTW",
       "return_date": "2027-05-12",
-      "price_per_person": 6936,
+      "price_per_person": 6951,
       "airlines": [
         "LOT"
       ],
@@ -79,38 +79,11 @@
       "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDhqBRIDVklFcgUSA1BBUhoaEgoyMDI3LTA1LTEzagUSA1BBUnIFEgNWSUVCAgEBSAGYAQE=&hl=cs&curr=CZK"
     }
   },
-  "failing_since": "2026-12-31T22:22+01:00",
+  "failing_since": null,
   "last_daily_report": "2026-12-31",
   "alert_price": null,
   "last_chart": "2026-12-31T21:19+01:00",
   "history": [
-    {
-      "time": "2026-12-01T21:22+01:00",
-      "prices": {
-        "KRK": 3572,
-        "KTW": 5286,
-        "PRG": 4651,
-        "VIE": 3378
-      }
-    },
-    {
-      "time": "2026-12-01T22:19+01:00",
-      "prices": {
-        "KRK": 3815,
-        "KTW": 5286,
-        "PRG": 4651,
-        "VIE": 3379
-      }
-    },
-    {
-      "time": "2026-12-01T23:19+01:00",
-      "prices": {
-        "KRK": 3814,
-        "KTW": 5288,
-        "PRG": 4955,
-        "VIE": 3379
-      }
-    },
     {
       "time": "2026-12-02T00:19+01:00",
       "prices": {
@@ -3571,6 +3544,15 @@
       "time": "2026-12-31T21:19+01:00",
       "prices": {
         "KRK": 3279,
+        "KTW": 5887,
+        "PRG": 4497,
+        "VIE": 3395
+      }
+    },
+    {
+      "time": "2026-12-31T23:21+01:00",
+      "prices": {
+        "KRK": 3506,
         "KTW": 5887,
         "PRG": 4497,
         "VIE": 3395
