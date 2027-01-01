@@ -7,7 +7,7 @@
     "KRK 2027-05-12": {
       "origin": "KRK",
       "return_date": "2027-05-12",
-      "price_per_person": 3515,
+      "price_per_person": 3775,
       "airlines": [
         "easyJet"
       ],
@@ -16,7 +16,7 @@
     "KRK 2027-05-13": {
       "origin": "KRK",
       "return_date": "2027-05-13",
-      "price_per_person": 3531,
+      "price_per_person": 3847,
       "airlines": [
         "easyJet"
       ],
@@ -72,135 +72,18 @@
     "VIE 2027-05-13": {
       "origin": "VIE",
       "return_date": "2027-05-13",
-      "price_per_person": 3395,
+      "price_per_person": 3399,
       "airlines": [
         "Austrian"
       ],
       "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDhqBRIDVklFcgUSA1BBUhoaEgoyMDI3LTA1LTEzagUSA1BBUnIFEgNWSUVCAgEBSAGYAQE=&hl=cs&curr=CZK"
     }
   },
-  "failing_since": "2027-01-01T12:23+01:00",
+  "failing_since": null,
   "last_daily_report": "2027-01-01",
   "alert_price": null,
-  "last_chart": "2027-01-01T07:20+01:00",
+  "last_chart": "2027-01-02T00:19+01:00",
   "history": [
-    {
-      "time": "2026-12-02T12:19+01:00",
-      "prices": {
-        "KRK": 3823,
-        "KTW": 5285,
-        "PRG": 4955,
-        "VIE": 3377
-      }
-    },
-    {
-      "time": "2026-12-02T13:19+01:00",
-      "prices": {
-        "KRK": 3823,
-        "KTW": 5285,
-        "PRG": 4955,
-        "VIE": 3377
-      }
-    },
-    {
-      "time": "2026-12-02T14:19+01:00",
-      "prices": {
-        "KRK": 3827,
-        "KTW": 5307,
-        "PRG": 4955,
-        "VIE": 3377
-      }
-    },
-    {
-      "time": "2026-12-02T15:19+01:00",
-      "prices": {
-        "KRK": 3827,
-        "KTW": 5307,
-        "PRG": 4955,
-        "VIE": 3377
-      }
-    },
-    {
-      "time": "2026-12-02T16:19+01:00",
-      "prices": {
-        "KRK": 3821,
-        "KTW": 5307,
-        "PRG": 4955,
-        "VIE": 3377
-      }
-    },
-    {
-      "time": "2026-12-02T17:19+01:00",
-      "prices": {
-        "KRK": 3818,
-        "KTW": 5294,
-        "PRG": 4955,
-        "VIE": 3376
-      }
-    },
-    {
-      "time": "2026-12-02T18:19+01:00",
-      "prices": {
-        "KRK": 3818,
-        "KTW": 5294,
-        "PRG": 4955,
-        "VIE": 3376
-      }
-    },
-    {
-      "time": "2026-12-02T19:19+01:00",
-      "prices": {
-        "KRK": 3820,
-        "KTW": 5294,
-        "PRG": 4955,
-        "VIE": 3375
-      }
-    },
-    {
-      "time": "2026-12-02T20:19+01:00",
-      "prices": {
-        "KRK": 3820,
-        "KTW": 5296,
-        "PRG": 4955,
-        "VIE": 3375
-      }
-    },
-    {
-      "time": "2026-12-02T21:19+01:00",
-      "prices": {
-        "KRK": 3819,
-        "KTW": 5296,
-        "PRG": 4955,
-        "VIE": 3375
-      }
-    },
-    {
-      "time": "2026-12-02T22:19+01:00",
-      "prices": {
-        "KRK": 3818,
-        "KTW": 5296,
-        "PRG": 4955,
-        "VIE": 3375
-      }
-    },
-    {
-      "time": "2026-12-02T23:19+01:00",
-      "prices": {
-        "KRK": 3818,
-        "KTW": 5355,
-        "PRG": 4955,
-        "VIE": 3375
-      }
-    },
-    {
-      "time": "2026-12-03T00:19+01:00",
-      "prices": {
-        "KRK": 3818,
-        "KTW": 5355,
-        "PRG": 4955,
-        "VIE": 3375
-      }
-    },
     {
       "time": "2026-12-03T01:19+01:00",
       "prices": {
@@ -3508,6 +3391,15 @@
       "time": "2027-01-01T11:19+01:00",
       "prices": {
         "KRK": 3515,
+        "KTW": 5887,
+        "PRG": 4497,
+        "VIE": 3395
+      }
+    },
+    {
+      "time": "2027-01-02T00:19+01:00",
+      "prices": {
+        "KRK": 3775,
         "KTW": 5887,
         "PRG": 4497,
         "VIE": 3395
